@@ -45,7 +45,8 @@ contributor:
   includeInCitation: true
 dateCreated: '2024-06-11T16:17:58.181842+00:00'
 datePublished: '2026-04-02T15:58:09.622837+00:00'
-description: A common source data used for testing AIND. Corresponds to a 
+description: A common source data used for testing AIND and potentially other pipelines.
+  ATM contains a single file which corresponds to a 
   particular run with a particular seed in a particular environment (no 
   provenance was recorded).  Should be ignored by regular users, but would be useful 
   for pipeline developers.
@@ -56,7 +57,7 @@ license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001849/versions/draft/assets/
-name: AIND Test Example
+name: Sample data for testing pipelines (such as AIND)
 publishedBy:
   endDate: '2026-04-02T15:58:09.622837+00:00'
   id: urn:uuid:349249d4-e9b0-4f5b-9afc-9e390de742d1
