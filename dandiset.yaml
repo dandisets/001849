@@ -3,28 +3,53 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_016124
+    name: Brain Imaging Data Structure (BIDS)
+    schemaKey: StandardsType
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 580204855
+  numberOfFiles: 3
+  numberOfSubjects: 1
   schemaKey: AssetsSummary
-citation: Halchenko, Yaroslav (2026) AIND Test Example (Version draft) [Data 
-  set]. DANDI Archive. https://dandiarchive.org/dandiset/001849/draft
+  species: []
+  variableMeasured:
+  - ElectrodeGroup
+  - ElectricalSeries
+citation: AIND Test Example (2026). (Version 0.260402.1558) [Data set]. DANDI 
+  Archive. https://doi.org/10.80507/dandi-sandbox.214527/0.260402.1558
 contributor:
-- affiliation: []
-  email: debian@onerussian.com
+- email: info@dandiarchive.org
+  name: Baker, Cody
   includeInCitation: true
-  name: Halchenko, Yaroslav
   roleName:
   - dcite:ContactPerson
   schemaKey: Person
-dateCreated: '2026-05-20T15:43:55.526275+00:00'
-description: "A common source data used for testing AIND. Corresponds to a particular
-  run with a particular seed in a particular environment (no provenance was recorded).\n\
-  \nShould be ignored by regular users, but would be useful for pipeline developers
-  and testing."
+- email: debian@onerussian.com
+  name: Halchenko, Yaroslav
+  includeInCitation: true
+dateCreated: '2024-06-11T16:17:58.181842+00:00'
+datePublished: '2026-04-02T15:58:09.622837+00:00'
+description: A common source data used for testing AIND. Corresponds to a 
+  particular run with a particular seed in a particular environment (no 
+  provenance was recorded).  Should be ignored by regular users, but would be useful 
+  for pipeline developers.
+ethicsApproval: []
 id: DANDI:001849/draft
 identifier: DANDI:001849
 license:
@@ -32,8 +57,27 @@ license:
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/001849/versions/draft/assets/
 name: AIND Test Example
+publishedBy:
+  endDate: '2026-04-02T15:58:09.622837+00:00'
+  id: urn:uuid:349249d4-e9b0-4f5b-9afc-9e390de742d1
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-04-02T15:58:09.622837+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:8d7908f2-59bc-46af-a95f-b0be0feda7a1
+    identifier: RRID:SCR_017571
+    name: DANDI-SANDBOX API
+    schemaKey: Software
+    version: 0.1.0
+relatedResource: []
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/001849/draft
 version: draft
+wasGeneratedBy:
+- id: urn:uuid:7dd22063-ec8d-4c4d-b39b-552bb01daf6e
+  name: manual labor
+  description: did download of https://sandbox.dandiarchive.org/dandiset/214527 and messed with manual tune up of dandiset.yaml copy over the stock one
+  schemaKey: Activity
+  startDate: '2026-05-20T12:02:02.000000+05:00'
